@@ -1,0 +1,181 @@
+fournisseur,montant,nb_mots,nb_lignes,confiance_ocr,has_ice,has_tva,has_date,has_numero,statut
+Tech Solutions MA,14350.79,187,19,91,1,1,1,1,Normale
+Maroc Print SARL,3907.48,144,36,94,1,1,1,1,Normale
+Fournisseur Inconnu,99066.0,79,12,60,0,0,1,0,Suspecte
+Clean Services,5091.76,183,23,90,1,1,1,1,Normale
+Fournitures Pro,6938.19,208,28,99,1,1,1,1,Normale
+Tech Solutions MA,17750.85,238,27,92,1,1,1,1,Normale
+Logistics MA,7183.43,122,36,99,1,1,1,1,Normale
+Fournitures Pro,6433.96,184,43,88,1,1,1,1,Normale
+Fournitures Pro,8955.89,121,45,93,1,1,1,1,Normale
+Clean Services,6142.82,126,17,98,0,1,1,1,Normale
+Logistics MA,7508.51,193,21,94,1,1,1,1,Normale
+Fournisseur Inconnu,96565.0,85,12,60,0,0,1,0,Suspecte
+Clean Services,4354.88,190,16,88,1,1,1,1,Normale
+DataServ Maroc,10177.55,241,35,99,0,1,1,1,Normale
+Maroc Print SARL,3424.12,183,21,91,0,1,1,1,Normale
+Office Plus Maroc,2493.58,134,22,88,1,1,1,1,Normale
+Logistics MA,7422.38,236,24,94,0,1,1,1,Normale
+DataServ Maroc,21571.37,152,30,98,1,1,1,1,Normale
+Office Plus Maroc,3148.06,143,41,91,1,1,1,1,Normale
+Clean Services,4160.78,150,45,97,1,1,1,1,Normale
+DataServ Maroc,15783.17,170,19,88,1,1,1,1,Normale
+Clean Services,5791.03,203,21,95,1,1,1,1,Normale
+Fournitures Pro,6221.56,124,17,92,1,1,1,1,Normale
+Logistics MA,7097.44,181,16,91,1,1,1,1,Normale
+Clean Services,5542.56,140,32,92,1,1,1,1,Normale
+XYZ Import,124043.0,12,8,55,0,0,1,0,Suspecte
+Fournitures Pro,5424.99,200,44,89,1,1,1,1,Normale
+DataServ Maroc,12275.93,247,27,98,0,1,1,1,Normale
+Maroc Print SARL,4417.55,167,21,91,0,1,1,1,Normale
+XYZ Import,115043.0,23,8,55,0,0,1,0,Suspecte
+Tech Solutions MA,19702.22,158,22,94,1,1,1,1,Normale
+Tech Solutions MA,23725.12,137,34,89,1,1,1,1,Normale
+Logistics MA,8341.19,190,32,88,1,1,1,1,Normale
+DataServ Maroc,12028.39,239,37,92,1,1,1,1,Normale
+Tech Solutions MA,19711.96,189,24,97,1,1,1,1,Normale
+Office Plus Maroc,2854.15,245,15,89,1,1,1,1,Normale
+Tech Solutions MA,15325.29,239,44,90,1,1,1,1,Normale
+Maroc Print SARL,5084.99,154,23,89,1,1,1,1,Normale
+Office Plus Maroc,3501.77,172,36,98,1,1,1,1,Normale
+Maroc Print SARL,5481.82,244,41,89,1,1,1,1,Normale
+Clean Services,5241.96,191,29,98,1,1,1,1,Normale
+DataServ Maroc,15514.1,241,40,94,1,1,1,1,Normale
+SARL Atlas Commerce,13173.71,183,21,88,1,1,1,1,Normale
+Fournitures Pro,4301.56,222,22,90,1,1,1,1,Normale
+Fournisseur Inconnu,92485.0,74,12,60,0,0,1,0,Suspecte
+Maroc Print SARL,3150.16,249,35,93,1,1,1,1,Normale
+Logistics MA,8145.62,224,25,94,1,1,1,1,Normale
+DataServ Maroc,11015.44,137,43,88,1,1,1,1,Normale
+Fournisseur Inconnu,99988.0,73,12,60,0,0,1,0,Suspecte
+Fournitures Pro,6361.86,176,23,94,0,1,1,1,Normale
+Fournisseur Inconnu,92573.0,77,12,60,0,0,1,0,Suspecte
+SARL Atlas Commerce,100843.0,204,40,92,1,1,1,1,Suspecte
+Clean Services,5647.69,128,15,89,1,1,1,1,Normale
+ABC Trading,87632.0,29,10,58,0,1,0,0,Suspecte
+Tech Solutions MA,18157.44,228,20,92,0,1,1,1,Normale
+Logistics MA,7247.36,129,18,97,0,1,1,1,Normale
+XYZ Import,119494.0,11,8,55,0,0,1,0,Suspecte
+Office Plus Maroc,3738.95,191,42,89,1,1,1,1,Normale
+DataServ Maroc,11038.63,150,38,91,1,1,1,1,Normale
+Tech Solutions MA,15396.03,236,15,99,1,1,1,1,Normale
+Fournisseur Inconnu,99405.0,79,12,60,0,0,1,0,Suspecte
+DataServ Maroc,15015.34,241,34,89,0,1,1,1,Normale
+Fournitures Pro,5968.18,226,16,91,0,1,1,1,Normale
+Tech Solutions MA,20348.19,180,42,90,1,1,1,1,Normale
+Maroc Print SARL,4167.09,206,15,97,1,1,1,1,Normale
+SARL Atlas Commerce,102933.0,209,40,92,1,1,1,1,Suspecte
+Tech Solutions MA,20270.11,160,40,98,0,1,1,1,Normale
+Fournitures Pro,5806.46,249,28,96,0,1,1,1,Normale
+Maroc Print SARL,4657.52,210,39,96,0,1,1,1,Normale
+Office Plus Maroc,2381.52,236,23,92,1,1,1,1,Normale
+Logistics MA,7301.41,140,42,91,1,1,1,1,Normale
+Logistics MA,10368.82,159,21,93,1,1,1,1,Normale
+Tech Solutions MA,21502.79,249,44,89,1,1,1,1,Normale
+Clean Services,5060.23,125,42,97,0,1,1,1,Normale
+Clean Services,4765.85,176,29,97,1,1,1,1,Normale
+Tech Solutions MA,19946.01,241,45,96,1,1,1,1,Normale
+Maroc Print SARL,3663.48,228,22,90,0,1,1,1,Normale
+Maroc Print SARL,4079.72,126,44,92,0,1,1,1,Normale
+Fournitures Pro,4243.78,163,36,89,1,1,1,1,Normale
+DataServ Maroc,13609.75,137,16,98,1,1,1,1,Normale
+Clean Services,4807.64,227,32,99,1,1,1,1,Normale
+Clean Services,5473.59,245,18,94,1,1,1,1,Normale
+Maroc Print SARL,4397.37,126,38,92,1,1,1,1,Normale
+Office Plus Maroc,2608.37,182,41,89,1,1,1,1,Normale
+Tech Solutions MA,21445.58,187,20,99,0,1,1,1,Normale
+Logistics MA,9218.79,122,36,96,1,1,1,1,Normale
+Maroc Print SARL,2817.18,135,27,99,1,1,1,1,Normale
+Office Plus Maroc,2299.07,177,35,89,1,1,1,1,Normale
+DataServ Maroc,13198.08,159,26,90,1,1,1,1,Normale
+DataServ Maroc,17215.4,153,38,97,0,1,1,1,Normale
+Office Plus Maroc,3406.76,127,30,93,1,1,1,1,Normale
+Fournitures Pro,4522.96,174,26,92,1,1,1,1,Normale
+Logistics MA,8166.38,207,18,92,0,1,1,1,Normale
+Maroc Print SARL,2860.2,218,27,97,0,1,1,1,Normale
+Clean Services,5259.88,182,24,98,1,1,1,1,Normale
+DataServ Maroc,16071.34,126,36,91,0,1,1,1,Normale
+Clean Services,3012.43,129,42,95,1,1,1,1,Normale
+SARL Atlas Commerce,10383.01,149,43,92,1,1,1,1,Normale
+Maroc Print SARL,4157.49,180,23,98,0,1,1,1,Normale
+Logistics MA,8386.33,205,25,96,1,1,1,1,Normale
+Office Plus Maroc,3457.7,200,28,97,1,1,1,1,Normale
+Tech Solutions MA,17734.81,149,39,90,1,1,1,1,Normale
+ABC Trading,83534.0,22,10,58,0,1,0,0,Suspecte
+SARL Atlas Commerce,100381.0,204,40,92,1,1,1,1,Suspecte
+DataServ Maroc,18171.37,139,29,96,1,1,1,1,Normale
+Fournitures Pro,5529.47,233,29,98,1,1,1,1,Normale
+Fournitures Pro,5613.53,182,39,95,0,1,1,1,Normale
+ABC Trading,92316.0,34,10,58,0,1,0,0,Suspecte
+Fournitures Pro,5777.21,145,17,96,1,1,1,1,Normale
+Clean Services,6564.64,152,16,92,1,1,1,1,Normale
+Logistics MA,6413.43,228,45,91,1,1,1,1,Normale
+Clean Services,4698.9,225,29,99,1,1,1,1,Normale
+Fournitures Pro,7859.92,239,28,99,1,1,1,1,Normale
+Maroc Print SARL,5045.71,181,38,94,0,1,1,1,Normale
+Logistics MA,6340.5,153,44,93,1,1,1,1,Normale
+Maroc Print SARL,85241.0,183,35,89,1,1,1,1,Suspecte
+Tech Solutions MA,23007.73,238,20,88,1,1,1,1,Normale
+Maroc Print SARL,5122.24,240,15,99,1,1,1,1,Normale
+Tech Solutions MA,21616.2,241,29,92,1,1,1,1,Normale
+SARL Atlas Commerce,13223.35,200,16,88,0,1,1,1,Normale
+SARL Atlas Commerce,11531.73,160,37,94,1,1,1,1,Normale
+Maroc Print SARL,86978.0,172,35,89,1,1,1,1,Suspecte
+DataServ Maroc,19569.09,249,34,88,1,1,1,1,Normale
+ABC Trading,92642.0,28,10,58,0,1,0,0,Suspecte
+Clean Services,3236.96,244,30,91,0,1,1,1,Normale
+Fournitures Pro,4534.99,235,18,91,1,1,1,1,Normale
+DataServ Maroc,14340.98,237,26,92,1,1,1,1,Normale
+Clean Services,4700.99,126,20,99,1,1,1,1,Normale
+Logistics MA,9233.82,222,36,98,1,1,1,1,Normale
+Maroc Print SARL,4613.95,217,18,93,1,1,1,1,Normale
+DataServ Maroc,9243.69,136,28,94,1,1,1,1,Normale
+Tech Solutions MA,23874.58,169,28,98,0,1,1,1,Normale
+Office Plus Maroc,2740.86,250,27,98,1,1,1,1,Normale
+ABC Trading,90827.0,18,10,58,0,1,0,0,Suspecte
+XYZ Import,116940.0,27,8,55,0,0,1,0,Suspecte
+Office Plus Maroc,3256.63,200,36,89,1,1,1,1,Normale
+Logistics MA,7295.79,131,38,95,1,1,1,1,Normale
+Tech Solutions MA,12346.88,214,26,91,1,1,1,1,Normale
+DataServ Maroc,17926.64,187,27,90,1,1,1,1,Normale
+XYZ Import,123042.0,13,8,55,0,0,1,0,Suspecte
+SARL Atlas Commerce,12137.13,208,32,94,1,1,1,1,Normale
+Clean Services,5314.25,188,17,91,1,1,1,1,Normale
+SARL Atlas Commerce,11928.35,214,33,96,1,1,1,1,Normale
+Fournisseur Inconnu,99453.0,90,12,60,0,0,1,0,Suspecte
+Fournitures Pro,4896.69,159,28,90,1,1,1,1,Normale
+XYZ Import,120912.0,15,8,55,0,0,1,0,Suspecte
+Maroc Print SARL,85697.0,186,35,89,1,1,1,1,Suspecte
+DataServ Maroc,11411.38,214,24,90,0,1,1,1,Normale
+Tech Solutions MA,24124.0,134,45,96,1,1,1,1,Normale
+Fournitures Pro,6209.49,139,37,92,1,1,1,1,Normale
+SARL Atlas Commerce,12648.17,162,27,88,0,1,1,1,Normale
+Fournisseur Inconnu,93824.0,78,12,60,0,0,1,0,Suspecte
+Logistics MA,8496.9,172,36,99,1,1,1,1,Normale
+SARL Atlas Commerce,12687.24,123,17,91,1,1,1,1,Normale
+SARL Atlas Commerce,10940.48,170,26,94,1,1,1,1,Normale
+Fournitures Pro,5729.07,143,39,88,1,1,1,1,Normale
+SARL Atlas Commerce,11381.58,140,28,98,1,1,1,1,Normale
+SARL Atlas Commerce,102729.0,205,40,92,1,1,1,1,Suspecte
+Clean Services,4496.52,170,17,97,1,1,1,1,Normale
+DataServ Maroc,9120.99,121,17,99,1,1,1,1,Normale
+ABC Trading,86020.0,16,10,58,0,1,0,0,Suspecte
+XYZ Import,118457.0,18,8,55,0,0,1,0,Suspecte
+DataServ Maroc,14585.21,155,38,89,1,1,1,1,Normale
+Tech Solutions MA,17292.31,168,24,91,1,1,1,1,Normale
+Logistics MA,8445.48,192,18,91,1,1,1,1,Normale
+Maroc Print SARL,2759.47,197,42,98,1,1,1,1,Normale
+ABC Trading,83231.0,32,10,58,0,1,0,0,Suspecte
+Tech Solutions MA,16790.89,238,36,96,1,1,1,1,Normale
+Clean Services,4765.41,169,37,99,0,1,1,1,Normale
+SARL Atlas Commerce,11930.58,219,25,98,0,1,1,1,Normale
+Clean Services,5328.75,168,23,88,0,1,1,1,Normale
+SARL Atlas Commerce,6760.51,211,21,98,1,1,1,1,Normale
+Office Plus Maroc,2545.31,217,23,94,1,1,1,1,Normale
+Fournisseur Inconnu,98922.0,77,12,60,0,0,1,0,Suspecte
+Clean Services,6465.65,222,26,91,1,1,1,1,Normale
+Clean Services,6538.04,122,18,89,1,1,1,1,Normale
+Logistics MA,10829.28,244,35,91,1,1,1,1,Normale
+Maroc Print SARL,2620.07,163,32,99,1,1,1,1,Normale
+Tech Solutions MA,17191.79,197,27,96,1,1,1,1,Normale
+SARL Atlas Commerce,11314.57,183,44,89,0,1,1,1,Normale
