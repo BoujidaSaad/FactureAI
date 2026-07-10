@@ -2,7 +2,6 @@
 __pycache__/
 *.pyc
 *.pyo
-*.pyd
 venv/
 .venv/
 env/
@@ -12,40 +11,41 @@ node_modules/
 dist/
 build/
 .vite/
-.next/
 
 # ═══════════ ENVIRONNEMENT ═══════════
 .env
 .env.local
 .env.production
-.env.development
 
 # ═══════════ BASE DE DONNÉES ═══════════
 *.db
 *.db-journal
 *.sqlite
-*.sqlite3
 
-# ═══════════ DONNÉES SENSIBLES ═══════════
+# ═══════════ MODÈLES ML (LOURDS) ═══════════
+backend/models/
+backend/model.pkl
+*.pth
+*.pkl
+
+# ═══════════ FACTURES DE TEST (LOURDES) ═══════════
+factures_test/*.pdf
+factures_test/*.png
+factures_test/*.jpg
 backend/data/uploads/*
-!backend/data/uploads/.gitkeep
+
+# ═══════════ FICHIERS RAPPORT (OPTIONNEL) ═══════════
+*.docx
+RAPPORT*.pdf
 
 # ═══════════ LOGS ═══════════
 *.log
-npm-debug.log*
-yarn-debug.log*
 
 # ═══════════ IDE ═══════════
 .vscode/
 .idea/
-*.swp
-*.swo
 
 # ═══════════ OS ═══════════
 .DS_Store
 Thumbs.db
 desktop.ini
-
-# ═══════════ MODÈLES ML (optionnel) ═══════════
-# *.pkl
-# *.joblib
